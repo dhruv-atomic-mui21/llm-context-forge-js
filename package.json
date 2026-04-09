@@ -4,6 +4,12 @@
   "description": "Production-grade LLMOps infrastructure for context window management, token counting, document chunking, and compression",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc",
     "test": "jest",
